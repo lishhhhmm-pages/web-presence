@@ -1,0 +1,303 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Web Presence</title>
+
+	<style>
+		:root {
+			/* Color Palette Variables */
+			--bg-body: #fafafa;
+			--text-main: #222;
+			--text-link: #0000EE;
+			/* Default browser blue, adapted below */
+			--bg-card: #fff;
+			--border-card: #ddd;
+
+			/* Table specific */
+			--table-border: #888;
+			--row-border: #ccc;
+			--row-odd: #fdfdfd;
+			--row-even: #f2f2f2;
+		}
+
+		/* Dark Mode Overrides */
+		@media (prefers-color-scheme: dark) {
+			:root {
+				--bg-body: #111;
+				--text-main: #ddd;
+				--text-link: #9bc4ff;
+				--bg-card: #1a1a1a;
+				--border-card: #333;
+
+				--table-border: #666;
+				--row-border: #333;
+				--row-odd: #1c1c1c;
+				--row-even: #222;
+			}
+		}
+
+		body {
+			margin: 0;
+			font-family: system-ui, sans-serif;
+			background: var(--bg-body);
+			color: var(--text-main);
+			line-height: 1.5;
+			padding: 1.5rem;
+		}
+
+		p {
+			margin: 0;
+		}
+
+		a {
+			color: var(--text-link);
+			text-decoration: none;
+			/* Removed underline for icon clarity */
+			display: inline-flex;
+			/* Centers icon vertically */
+			align-items: center;
+		}
+
+		a:hover {
+			text-decoration: underline;
+		}
+
+		/* Layout Utilities */
+		header,
+		main,
+		footer {
+			max-width: 700px;
+			margin: auto;
+		}
+
+		.wrap {
+			display: flex;
+			flex-wrap: wrap;
+			gap: 1rem;
+		}
+
+		.half {
+			flex: 1 1 calc(50% - 1rem);
+		}
+
+		.full {
+			flex: 1 1 100%;
+		}
+
+		@media (max-width: 900px) {
+			.half {
+				flex: 1 1 100%;
+			}
+		}
+
+		/* Header */
+		header {
+			display: flex;
+			gap: 1rem;
+			justify-content: space-between;
+			align-items: baseline;
+			margin-bottom: 1rem;
+		}
+
+		#langToggle {
+			cursor: pointer;
+			font-weight: 600;
+			user-select: none;
+			text-decoration: none;
+		}
+
+		/* Components */
+		h2 {
+			margin: 0.3rem 0 0.6rem;
+		}
+
+		.card {
+			border: 1px solid var(--border-card);
+			border-radius: 10px;
+			padding: 1rem;
+			background: var(--bg-card);
+		}
+
+		/* Tables */
+		table {
+			width: 100%;
+			border-collapse: collapse;
+			border: 1px solid var(--table-border);
+			border-radius: 6px;
+			overflow: hidden;
+		}
+
+		td {
+			padding: 0.6rem;
+		}
+
+		td:last-child {
+			text-align: right;
+			width: 1%;
+			/* Shrink column to fit icon */
+			white-space: nowrap;
+		}
+
+		/* Zebra Striping & Borders */
+		tr {
+			border-top: 1px solid var(--row-border);
+		}
+
+		tr:first-child {
+			border-top: none;
+		}
+
+		tr:nth-child(odd) {
+			background: var(--row-odd);
+		}
+
+		tr:nth-child(even) {
+			background: var(--row-even);
+		}
+
+		/* Specific Table Tweaks */
+		#contactTable td:first-child {
+			width: 1%;
+			white-space: nowrap;
+		}
+
+		/* Icon Styling */
+		.icon-link {
+			width: 20px;
+			height: 20px;
+			stroke-width: 2;
+			stroke: currentColor;
+			/* Inherits link color */
+			fill: none;
+			stroke-linecap: round;
+			stroke-linejoin: round;
+		}
+	</style>
+</head>
+
+<body>
+
+	<header>
+		<h1 style="margin: 0;" data-en="Web Presence" data-gr="Παρουσία στο Διαδίκτυο">Web Presence</h1>
+		<span id="langToggle" role="button" aria-label="Toggle Language">GR</span>
+	</header>
+
+	<main class="wrap">
+
+		<section class="card full">
+			<p data-en="We specialize in lightweight, fully static websites for local businesses using only HTML, CSS, and JavaScript. Whether it’s a landing page, an informational site, a small menu, or a simple business site, our pages are fast, easy to host on platforms like GitHub Pages, and clearly showcase your business to customers." data-gr="Ειδικευόμαστε στις ελαφριές, πλήρως στατικές ιστοσελίδες για τοπικές επιχειρήσεις χρησιμοποιώντας μόνο HTML, CSS και JavaScript. Είτε πρόκειται για landing page, σελίδα πληροφοριών, μικρό μενού ή απλή επιχειρηματική σελίδα, οι σελίδες μας είναι γρήγορες, εύκολες στη φιλοξενία σε πλατφόρμες όπως το GitHub Pages και παρουσιάζουν με σαφήνεια την επιχείρησή σας στους πελάτες.">
+				We specialize in lightweight, fully static websites for local businesses using only HTML, CSS, and JavaScript. Whether it’s a landing page, an informational site, a small menu, or a simple business site, our pages are fast, easy to host on platforms like GitHub Pages, and clearly showcase your business to customers.
+			</p>
+		</section>
+
+		<section class="card full">
+			<h2 data-en="Existing businesses we handle" data-gr="Επιχειρήσεις που έχουμε αναλάβει">
+				Existing businesses we handle
+			</h2>
+
+			<table>
+				<tr>
+					<td data-en="Local accountant office" data-gr="Τοπικό λογιστικό γραφείο">Local accountant office</td>
+					<td>
+						<a href="#" aria-label="Visit Site">
+							<svg class="icon-link" viewBox="0 0 24 24">
+								<path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+								<polyline points="15 3 21 3 21 9"></polyline>
+								<line x1="10" y1="14" x2="21" y2="3"></line>
+							</svg>
+						</a>
+					</td>
+				</tr>
+				<tr>
+					<td data-en="Traditional restaurant" data-gr="Παραδοσιακό εστιατόριο">Traditional restaurant</td>
+					<td>
+						<a href="#" aria-label="Visit Site">
+							<svg class="icon-link" viewBox="0 0 24 24">
+								<path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+								<polyline points="15 3 21 3 21 9"></polyline>
+								<line x1="10" y1="14" x2="21" y2="3"></line>
+							</svg>
+						</a>
+					</td>
+				</tr>
+				<tr>
+					<td data-en="Small retail shop" data-gr="Μικρό κατάστημα λιανικής">Small retail shop</td>
+					<td>
+						<a href="#" aria-label="Visit Site">
+							<svg class="icon-link" viewBox="0 0 24 24">
+								<path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+								<polyline points="15 3 21 3 21 9"></polyline>
+								<line x1="10" y1="14" x2="21" y2="3"></line>
+							</svg>
+						</a>
+					</td>
+				</tr>
+				<tr>
+					<td data-en="Freelancer info page" data-gr="Σελίδα πληροφοριών ελεύθερου επαγγελματία">Freelancer info page</td>
+					<td>
+						<a href="#" aria-label="Visit Site">
+							<svg class="icon-link" viewBox="0 0 24 24">
+								<path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+								<polyline points="15 3 21 3 21 9"></polyline>
+								<line x1="10" y1="14" x2="21" y2="3"></line>
+							</svg>
+						</a>
+					</td>
+				</tr>
+			</table>
+		</section>
+
+		<section class="card half">
+			<h2 data-en="Contact" data-gr="Επικοινωνία">Contact</h2>
+
+			<table id="contactTable">
+				<tr>
+					<td>Phone</td>
+					<td><a href="tel:+306900000000">+30 690 123 4567</a></td>
+				</tr>
+				<tr>
+					<td>Email</td>
+					<td><a href="mailto:info@example.com">info@example.com</a></td>
+				</tr>
+			</table>
+
+		</section>
+
+	</main>
+
+	<footer style="margin-top:1rem; text-align:center;">
+		<p><span data-en="Web Presence" data-gr="Παρουσία στο Διαδίκτυο">Web Presence</span> &copy; <span id="year"></span></p>
+	</footer>
+
+	<script>
+		// Cache DOM elements once
+		const langSwitch = document.getElementById("langToggle");
+		const yearSpan = document.getElementById("year");
+		const htmlTag = document.documentElement;
+		const translatableElements = document.querySelectorAll("[data-en]");
+
+		let currentLang = "en";
+
+		langSwitch.addEventListener("click", () => {
+			// Toggle state
+			currentLang = currentLang === "en" ? "gr" : "en";
+
+			// Update button text and HTML lang attribute
+			langSwitch.textContent = currentLang === "en" ? "GR" : "EN";
+			htmlTag.lang = currentLang;
+
+			// Batch update text content
+			translatableElements.forEach(el => {
+				el.textContent = el.dataset[currentLang];
+			});
+		});
+
+		yearSpan.textContent = new Date().getFullYear();
+	</script>
+
+</body>
+
+</html>
